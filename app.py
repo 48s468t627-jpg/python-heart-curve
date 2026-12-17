@@ -27,21 +27,21 @@ if st.session_state.step == 0:
 # 第一次：愛心
 elif st.session_state.step == 1:
 
-x = np.linspace(-2, 2, 500)
-y = np.linspace(-2, 2, 500)
+     x = np.linspace(-2, 2, 500)
+     y = np.linspace(-2, 2, 500)
 
-X, Y = np.meshgrid(x, y)
+     X, Y = np.meshgrid(x, y)
 
-Z =(X ** 2 + Y ** 2-1) ** 3 - X ** 2 * Y ** 3 
+     Z =(X ** 2 + Y ** 2-1) ** 3 - X ** 2 * Y ** 3 
 
-fig, ax = plt.subplots()
+     fig, ax = plt.subplots()
 
-plt.contour(X, Y,Z,levels=[0],colors="red")
-plt.axis("equal")
-plt.axis("off")
+     plt.contour(X, Y,Z,levels=[0],colors="red")
+     plt.axis("equal")
+     plt.axis("off")
 
-st.pyplot(fig)
-st.write("送你一顆愛心 ❤️")
+     st.pyplot(fig)
+     st.write("送你一顆愛心 ❤️")
 
 # 第二次：大便
 else:
