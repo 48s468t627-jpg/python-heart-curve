@@ -79,3 +79,5 @@ else:
 
     ax.set_aspect("equal")
     ax.axis("off")
+    st.pyplot(fig)
+    st.subheader("哈哈哈！被騙了吧！💩")
